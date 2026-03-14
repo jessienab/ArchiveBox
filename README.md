@@ -1375,9 +1375,10 @@ git pull --recurse-submodules
 #### 2. Option A: Install the Python, JS, and system dependencies directly on your machine
 
 ```bash
-# Install ArchiveBox + python dependencies
+# Install ArchiveBox + python dependencies + activate venv
 pip install uv
 ./bin/lock_pkgs.sh         # (aka `uv venv; uv sync;` + generate requirements.txt)
+source .venv/bin/activate
 
 # Install ArchiveBox runtime dependencies
 mkdir -p data && cd data
